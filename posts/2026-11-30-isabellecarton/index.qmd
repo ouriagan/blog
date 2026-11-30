@@ -1,0 +1,39 @@
+---
+title: "Départ à la retraite d'Isabelle Carton, psychologue clinicienne au service psychosocial belge"
+description: "Quelques mots personnels à l'occasion du départ à la pension de ma collègue Isabelle Carton, psychologue clinicienne au service psychosocial (SPS) des prisons belges"
+author:
+  - name: Benjamin Thiry
+date: "2026-11-30"
+image: "isabellecarton.jpg"
+keywords: [prison, psychologie]
+categories: [réflexion personnelle]
+citation: true
+csl: ../../apa.csl
+lang: fr
+social:
+  image: "isabellecarton.jpg"
+---
+
+![](isabellecarton.jpg){fig-alt="Isabelle Carton" fig-align="center" width="420"}
+
+En cette froide journée du vendredi 27 novembre 2026, me voici en route vers la prison de Nivelles à l’occasion du départ à la pension d’Isabelle Carton, psychologue clinicienne au service psychosocial (SPS) des prisons belges. La réunion a lieu dans le réfectoire de la prison, un réfectoire kitschement décoré aux influences navales et méditerranéennes. L’ambiance est chaleureuse et Isabelle est entourée de ses collègues, de différents services, tant internes qu'externes à la prison. Ce jour n’est pas comme tous les autres puisqu’il annonce son départ : elle quitte le bateau. Ses collègues le savent, le sentent : *« Ce ne sera pas la même chose sans elle »* me dit l'une d'elle. En effet, Isabelle était un personnage stable et central de l’équipe, comme un repère rassurant.
+
+Isabelle a connu les Unités d’Orientation et de Traitement (UOT), prémices du service psychosocial (SPS), et assista dès lors à la genèse et au développement du service. A l’époque, les psychologues étaient bien moins nombreux qu'aujourd'hui et étaient des aventuriers en terre inconnue voire hostile. Isabelle a constamment maintenu un engagement enthousiaste, prudent et réfléchi dans les évolutions du service. Elle pouvait être soutenante mais également critique, toujours avec subtilité voire un brin de malice. Notamment inspirée par la psychanalyse, elle savait entendre ce qui n’était pas dit explicitement, s’en décaler et proposer une perspective nouvelle voire inédite.
+
+Comment ne pas la voir comme une sage qui contrarie les personnes qui ruent dans les brancards mais qui rassure celles qui souhaitent réfléchir, et parler. Parler, voici bien le mot qu’elle semble avoir défendu durant toutes ces années. Parler pour contrer un mouvement puissant du monde carcéral : l’agir perpétuel, agir qui charrie les espaces de réflexion. Lorsque le temps était à la tempête, lorsque la houle chahutait la course du bateau, Isabelle semblait tenir la boussole et maintenir le cap, non sans doutes. Ces doutes lui conféraient une humilité tranquille qui invitait tout un chacun à dégonfler ses propres certitudes.
+
+J’ai eu l’occasion d’intervenir dans les écoles de criminologie de Bruxelles et de Louvain-la-Neuve avec elle à plusieurs reprises. Son intention pédagogique était assez claire : *réinscrire le présent dans une continuité temporelle*, *désamorcer la fascination de l’acte* pour permettre l’*émergence d’un sujet*. Dit autrement, Isabelle visait à *dévoiler l’être humain caché derrière l’acte que la société pouvait lui reprocher*. Selon elle, il s’agissait d’*être là*, c’est-à-dire de croire qu’écouter une personne puisse lui permettre de sortir de la place à laquelle elle a été cantonnée.
+
+Etre là : tout simplement.
+
+Mais il est parfois si difficile d'être simple.
+
+Hmmm... Me voilà l’entendre dans mon esprit. A lire ces lignes, elle me dirait *« Oui, c’est un peu cela mais pas tout à fait... »*. Elle pouvait toujours nous rejoindre puis nous amener à aller au-delà de notre pensée.
+
+Elle va bien sûr nous manquer profondément. Mais elle a semé de nombreuses graines au fil de ces années. Ces graines connaissent évidemment des destins incertains. Mais des destins quand même. Je souhaitais que ce texte soit une de ces graines ainsi qu'un remerciement ému pour les échanges que j’ai eu le plaisir d'avoir avec elle. Un remerciement également pour sa place au sein du service psychosocial. Et pour l’heure, je reste persuadé que sa lumière éclairera d’autres chemins.
+
+Bonne route à toi, chère Isabelle.
+
+Amicalement
+
+Benjamin
